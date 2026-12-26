@@ -1,0 +1,11 @@
+@tailwind base;@tailwind components;@tailwind utilities;
+body{@apply bg-paper text-ink font-body leading-relaxed}
+h1,h2,h3{@apply font-head text-green}
+h1{@apply text-4xl sm:text-5xl font-bold mb-6}
+h2{@apply text-2xl font-bold mb-4}
+.btn{@apply inline-block rounded border-2 border-green bg-green px-5 py-2 text-white}
+.btn-alt{@apply bg-transparent text-green}
+.field{@apply w-full rounded border border-line bg-white px-3 py-2}
+@media print{header,footer,body>div{display:none!important}}
+:focus-visible{outline:3px solid #b93a2b;outline-offset:2px}
+.btn:disabled{opacity:.4;cursor:not-allowed}
